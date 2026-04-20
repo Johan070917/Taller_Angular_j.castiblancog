@@ -1,0 +1,129 @@
+.seasons-average {
+  padding: 14px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #333;
+  border-top: 2px solid #e0e0e0;
+  background: #fafafa;
+}
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app-wrapper {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.app-header {
+  background-color: #00acc1;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 24px;
+}
+
+.app-header h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.tv-icon {
+  display: flex;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  gap: 0;
+  padding: 24px;
+  align-items: flex-start;
+}
+
+.series-table {
+  flex: 0 0 460px;
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.series-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.series-table thead th {
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.series-table tbody tr {
+  cursor: pointer;
+  transition: background 0.15s;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.series-table tbody tr:hover {
+  background: #e0f7fa;
+}
+
+.series-table tbody tr.selected {
+  background: #e0f7fa;
+}
+
+.series-table tbody td {
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.series-table tbody td.name-cell {
+  color: #0097a7;
+  font-weight: 500;
+}
+
+.serie-detail {
+  flex: 1;
+  padding: 0 24px;
+  max-width: 480px;
+}
+
+.detail-poster {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.serie-detail h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.serie-detail p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.serie-detail a {
+  color: #0097a7;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.serie-detail a:hover {
+  text-decoration: underline;
+}

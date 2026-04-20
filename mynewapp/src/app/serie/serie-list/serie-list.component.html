@@ -1,0 +1,54 @@
+<div class="app-wrapper">
+  <header class="app-header">
+    <div class="tv-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="48" height="48">
+        <rect x="4" y="10" width="56" height="36" rx="4" fill="white"/>
+        <rect x="8" y="14" width="48" height="28" rx="2" fill="#0097a7"/>
+        <rect x="20" y="48" width="24" height="4" fill="white"/>
+        <rect x="16" y="52" width="32" height="3" rx="1" fill="white"/>
+      </svg>
+    </div>
+    <h1>TV Series</h1>
+  </header>
+
+  <div class="content">
+    <div class="series-table">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Channel</th>
+            <th>Seasons</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr
+            *ngFor="let serie of series; let i = index"
+            (click)="selectSerie(serie)"
+            [class.selected]="selectedSerie?.id === serie.id">
+            <td>{{ i + 1 }}</td>
+            <td class="name-cell">{{ serie.name }}</td>
+            <td>{{ serie.channel }}</td>
+            <td>{{ serie.seasons }}</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4" class="seasons-average">
+              Seasons average: {{ getSeasonsAverage() }}
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="serie-detail" *ngIf="selectedSerie">
+      <img [src]="selectedSerie.poster" [alt]="selectedSerie.name" class="detail-poster"/>
+      <h2>{{ selectedSerie.name }}</h2>
+      <p>{{ selectedSerie.description }}</p>
+      <a [href]="selectedSerie.webpage" target="_blank">Ver más</a>
+    </div>
+  </div>
+</div>
+
